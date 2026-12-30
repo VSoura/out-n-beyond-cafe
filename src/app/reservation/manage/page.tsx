@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { OwnerReservationsTable } from "@/components/OwnerReservationsTable";
-import { GreekKeyDivider } from "@/components/GreekKeyDivider";
 import { PageEntrance } from "@/components/MotionPrimitives";
 
 export const metadata: Metadata = {
@@ -37,7 +36,7 @@ export default function ManageReservationsPage() {
             </p>
           </div>
 
-          <GreekKeyDivider className="mb-10" />
+          <hr className="border-t border-hairline mb-10" />
 
           <OwnerReservationsTable />
         </div>

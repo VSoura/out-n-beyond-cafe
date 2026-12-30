@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { Clock, MapPin, ShieldCheck } from "lucide-react";
 import { ReservationForm } from "@/components/ReservationForm";
-import { GreekKeyDivider } from "@/components/GreekKeyDivider";
 import { OUTLETS } from "@/lib/cafe-data";
 import { PageEntrance } from "@/components/MotionPrimitives";
 
@@ -34,7 +33,7 @@ export default function ReservationPage() {
             </p>
           </div>
 
-          <GreekKeyDivider className="mb-12" />
+          <hr className="border-t border-hairline mb-12" />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             <div className="lg:col-span-7">

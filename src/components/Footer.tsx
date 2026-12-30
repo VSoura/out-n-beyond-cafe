@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { MapPin, Phone, Mail, Clock, ArrowUpRight } from "lucide-react";
 import { CAFE_BRAND, OUTLETS } from "@/lib/cafe-data";
-import { GreekKeyDivider } from "./GreekKeyDivider";
 
 export function Footer() {
   const flagship = OUTLETS[0];
@@ -141,7 +140,7 @@ export function Footer() {
           </div>
         </div>
 
-        <GreekKeyDivider color="#E5A91A" className="my-10 opacity-45" />
+        <hr className="border-t border-white/15 my-10" />
 
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-white/60">
           <p>

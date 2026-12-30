@@ -6,7 +6,6 @@ import {
   OUTLETS,
   VERIFIED_REVIEWS,
 } from "@/lib/cafe-data";
-import { GreekKeyDivider } from "@/components/GreekKeyDivider";
 import { RevealBlock } from "@/components/MotionPrimitives";
 
 const FEATURED_VISUAL_PLATES = [
@@ -226,7 +225,7 @@ export default function HomePage() {
       </section>
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <GreekKeyDivider />
+        <hr className="border-t border-hairline" />
       </div>
 
       {/* 3. FEATURED BEVERAGES (VERIFIED PHOTOGRAPHS) */}

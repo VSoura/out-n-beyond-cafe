@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { ArrowUpRight, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { CAFE_BRAND, OUTLETS } from "@/lib/cafe-data";
 import { ContactForm } from "@/components/ContactForm";
-import { GreekKeyDivider } from "@/components/GreekKeyDivider";
 import { PageEntrance } from "@/components/MotionPrimitives";
 
 export const metadata: Metadata = {
@@ -32,7 +31,7 @@ export default function ContactPage() {
             </p>
           </div>
 
-          <GreekKeyDivider className="mb-12" />
+          <hr className="border-t border-hairline mb-12" />
 
           {/* Outlet Cards */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14">

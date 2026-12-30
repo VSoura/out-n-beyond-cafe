@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { MenuBrowser } from "@/components/MenuBrowser";
-import { GreekKeyDivider } from "@/components/GreekKeyDivider";
 import { PageEntrance } from "@/components/MotionPrimitives";
 
 export const metadata: Metadata = {
@@ -44,7 +43,7 @@ export default function MenuPage() {
             </Link>
           </div>
 
-          <GreekKeyDivider className="mb-12" />
+          <hr className="border-t border-hairline mb-12" />
 
           <MenuBrowser />
         </div>

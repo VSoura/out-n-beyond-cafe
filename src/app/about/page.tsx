@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
 import { CAFE_BRAND, OUTLETS } from "@/lib/cafe-data";
-import { GreekKeyDivider } from "@/components/GreekKeyDivider";
 import { RevealBlock, PageEntrance } from "@/components/MotionPrimitives";
 
 export const metadata: Metadata = {
@@ -11,33 +10,6 @@ export const metadata: Metadata = {
   description:
     "Discover the Santorini-inspired architecture, cobalt brick arches, mosaic coffee bar, and hospitality philosophy of Out n Beyond Cafe & Bistro in Salt Lake & Gariahat, Kolkata.",
 };
-
-const DESIGN_PALETTE = [
-  {
-    name: "Santorini Cobalt",
-    hex: "#16469A",
-    source: "Tall brick arches, Greek-key glass partitions, lattice windows & picket fence",
-    swatchClass: "bg-cobalt",
-  },
-  {
-    name: "Limewash Plaster",
-    hex: "#FAF8F4",
-    source: "Whitewashed brick walls, scalloped niches & daylight-bright plaster rooms",
-    swatchClass: "bg-plaster border border-hairline",
-  },
-  {
-    name: "Cycladic Marigold",
-    hex: "#E5A91A",
-    source: "Arched window trim, cross-back chairs, ladder shelf & dome pendant interiors",
-    swatchClass: "bg-marigold",
-  },
-  {
-    name: "Velvet Navy",
-    hex: "#10203B",
-    source: "Scalloped upholstered banquettes, deep seat cushions & dining armchairs",
-    swatchClass: "bg-navy",
-  },
-];
 
 export default function AboutPage() {
   return (
@@ -82,57 +54,6 @@ export default function AboutPage() {
               <p className="text-[11px] uppercase tracking-[0.14em] text-slate-ink mt-3">
                 Verified Exterior · AJ-7, 1st Avenue Road, Salt Lake
               </p>
-            </div>
-          </div>
-        </section>
-
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <GreekKeyDivider />
-        </div>
-
-        {/* Real Architectural Palette */}
-        <section className="py-20 sm:py-24 px-5 sm:px-8">
-          <div className="mx-auto max-w-7xl">
-            <RevealBlock className="max-w-2xl mb-12">
-              <p className="text-xs uppercase tracking-[0.24em] font-semibold text-cobalt mb-3">
-                Visual Identity
-              </p>
-              <h2 className="font-display text-3xl sm:text-5xl text-navy font-normal tracking-[-0.02em]">
-                Colours taken straight from our walls.
-              </h2>
-              <p className="text-sm sm:text-base text-slate-ink mt-4 leading-relaxed">
-                This website deliberately skips generic dark coffee-brown
-                templates. Its palette is drawn directly from Out n Beyond’s
-                physical interior photographs.
-              </p>
-            </RevealBlock>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {DESIGN_PALETTE.map((swatch, idx) => (
-                <RevealBlock
-                  key={swatch.hex}
-                  delay={idx * 0.06}
-                  className="bg-white border border-hairline p-5 space-y-4"
-                >
-                  <div
-                    className={`h-24 w-full ${swatch.hex === "#FAF8F4" ? "border border-hairline" : ""}`}
-                    style={{ backgroundColor: swatch.hex }}
-                  />
-                  <div>
-                    <div className="flex items-baseline justify-between">
-                      <h3 className="font-display text-xl text-navy font-medium">
-                        {swatch.name}
-                      </h3>
-                      <span className="text-xs font-mono text-slate-ink">
-                        {swatch.hex}
-                      </span>
-                    </div>
-                    <p className="text-xs text-slate-ink leading-relaxed mt-2">
-                      {swatch.source}
-                    </p>
-                  </div>
-                </RevealBlock>
-              ))}
             </div>
           </div>
         </section>

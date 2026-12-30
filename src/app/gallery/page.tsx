@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { GalleryGrid } from "@/components/GalleryGrid";
-import { GreekKeyDivider } from "@/components/GreekKeyDivider";
 import { PageEntrance } from "@/components/MotionPrimitives";
 
 export const metadata: Metadata = {
@@ -30,7 +29,7 @@ export default function GalleryPage() {
             </p>
           </div>
 
-          <GreekKeyDivider className="mb-12" />
+          <hr className="border-t border-hairline mb-12" />
 
           <GalleryGrid />
         </div>
